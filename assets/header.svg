@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Pranav Somawar — Systems, Linux Desktop, and Applied AI">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-green" cx="18%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.55"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="218" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="898" height="218" rx="12" fill="url(#bg-grad)"/>
+    <rect x="460" y="1" width="439" height="218" fill="url(#dot-grid)" opacity="0.65"/>
+    <rect x="1" y="1" width="898" height="218" fill="url(#glow-blue)"/>
+    <rect x="1" y="1" width="898" height="218" fill="url(#glow-green)"/>
+
+    <!-- Top accent bar -->
+    <rect x="1" y="1" width="898" height="3" fill="#58a6ff" opacity="0.85"/>
+
+    <!-- Left column: Identity & focus -->
+    <g transform="translate(38, 42)">
+      <!-- Terminal breadcrumb -->
+      <circle cx="6" cy="5" r="4" fill="#3fb950"/>
+      <text x="18" y="9" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.3">
+        ~/pranavsomawar17
+      </text>
+
+      <!-- Name -->
+      <text x="0" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">
+        Pranav Somawar
+      </text>
+
+      <!-- Tagline -->
+      <text x="0" y="83" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+        Systems tools, Wayland desktop workflows &amp; local-first AI.
+      </text>
+
+      <!-- Domain pills -->
+      <g transform="translate(0, 108)">
+        <rect x="0" y="0" width="118" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <circle cx="14" cy="14" r="4" fill="#dea584"/>
+        <text x="25" y="18" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Rust &amp; Systems</text>
+
+        <rect x="128" y="0" width="122" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <circle cx="142" cy="14" r="4" fill="#58a6ff"/>
+        <text x="153" y="18" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Linux / Wayland</text>
+
+        <rect x="260" y="0" width="96" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <circle cx="274" cy="14" r="4" fill="#3fb950"/>
+        <text x="285" y="18" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Applied AI</text>
+
+        <rect x="366" y="0" width="94" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <circle cx="380" cy="14" r="4" fill="#a371f7"/>
+        <text x="391" y="18" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Full-Stack</text>
+      </g>
+    </g>
+
+    <!-- Right column: profile.toml mini-card -->
+    <g transform="translate(534, 32)">
+      <rect x="0" y="0" width="330" height="156" rx="8" fill="#0b0f14" stroke="#30363d" stroke-width="1"/>
+      <rect x="0" y="0" width="330" height="30" rx="8" fill="#161b22"/>
+      <rect x="0" y="22" width="330" height="8" fill="#161b22"/>
+      <line x1="0" y1="30" x2="330" y2="30" stroke="#30363d" stroke-width="1"/>
+
+      <!-- Window dots -->
+      <circle cx="16" cy="15" r="4.5" fill="#f85149" opacity="0.85"/>
+      <circle cx="31" cy="15" r="4.5" fill="#d29922" opacity="0.85"/>
+      <circle cx="46" cy="15" r="4.5" fill="#3fb950" opacity="0.85"/>
+      <text x="64" y="19" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+        profile.toml
+      </text>
+
+      <!-- TOML content with aligned columns -->
+      <text x="16" y="54" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        <tspan fill="#79c0ff">focus</tspan><tspan x="66" fill="#8b949e">=</tspan><tspan x="80" fill="#a5d6ff">["Systems", "Linux", "AI"]</tspan>
+      </text>
+      <text x="16" y="77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        <tspan fill="#79c0ff">stack</tspan><tspan x="66" fill="#8b949e">=</tspan><tspan x="80" fill="#a5d6ff">["Rust", "Python", "TS", "CUDA"]</tspan>
+      </text>
+      <text x="16" y="100" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        <tspan fill="#79c0ff">env</tspan><tspan x="66" fill="#8b949e">=</tspan><tspan x="80" fill="#a5d6ff">"Fedora · Hyprland / GNOME"</tspan>
+      </text>
+      <text x="16" y="123" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        <tspan fill="#79c0ff">status</tspan><tspan x="66" fill="#8b949e">=</tspan><tspan x="80" fill="#3fb950">"open_to_opportunities"</tspan>
+      </text>
+      <text x="16" y="144" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#484f58">
+        # github.com/pranavsomawar17
+      </text>
+    </g>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="898" height="218" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
